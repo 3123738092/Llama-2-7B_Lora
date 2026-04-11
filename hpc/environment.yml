@@ -1,0 +1,22 @@
+name: lora-hpc
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch=2.3.1
+  - torchvision=0.18.1
+  - torchaudio=2.3.1
+  - pytorch-cuda=12.1
+  - pip:
+      - transformers==4.41.2
+      - datasets==2.20.0
+      - peft==0.11.1
+      - accelerate==0.31.0
+      - bitsandbytes==0.43.1
+      - matplotlib==3.8.4
+      - numpy==1.26.4
+      - tqdm==4.66.4
